@@ -1,0 +1,1 @@
+select * from sales.orders limit 10;
